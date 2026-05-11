@@ -11,7 +11,7 @@ Bridging the gap between complex enterprise routing protocols and pragmatic, off
 
 ## 🛠 Technical Stack
 - **Framework:** Next.js (React)
-- **Styling:** Tailwind CSS (Custom "Elderly Care" Inspired Palette)
+- **Styling:** Tailwind CSS (Custom "Coffee Theme" Inspired Palette)
 - **Animation:** Framer Motion (Subtle Staggered Entrances)
 - **Typography:** Playfair Display (Serif) & Inter (Sans-Serif)
 - **Asset Pipeline:** Local Node.js mirroring for high-performance image delivery.
