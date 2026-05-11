@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0c1010"/>
+      <stop offset="100%" style="stop-color:#080c0c"/>
+    </linearGradient>
+    <linearGradient id="status-bar3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00796b"/>
+      <stop offset="100%" style="stop-color:#00897b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="760" height="420" rx="10" fill="url(#bg3)"/>
+  <!-- Title bar -->
+  <rect width="760" height="36" rx="10" fill="#0a0e0e"/>
+  <rect y="18" width="760" height="18" fill="#0a0e0e"/>
+  <circle cx="16" cy="18" r="5.5" fill="#ff5f57"/>
+  <circle cx="34" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="52" cy="18" r="5.5" fill="#28c840"/>
+  <text x="380" y="22" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="rgba(255,255,255,0.3)">auth_middleware.js — JWT Validation Skill-Test</text>
+  <!-- Gutter -->
+  <rect x="0" y="36" width="48" height="384" fill="rgba(0,0,0,0.25)"/>
+  <rect x="48" y="36" width="1" height="384" fill="rgba(255,255,255,0.05)"/>
+
+  <!-- Line numbers -->
+  <text x="38" y="60" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">1</text>
+  <text x="38" y="80" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">2</text>
+  <text x="38" y="100" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">3</text>
+  <text x="38" y="120" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">4</text>
+  <text x="38" y="140" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">5</text>
+  <text x="38" y="160" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">6</text>
+  <text x="38" y="180" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">7</text>
+  <text x="38" y="200" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">8</text>
+  <text x="38" y="220" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">9</text>
+  <text x="38" y="240" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">10</text>
+  <text x="38" y="260" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">11</text>
+  <text x="38" y="280" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">12</text>
+  <text x="38" y="300" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">13</text>
+  <text x="38" y="320" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">14</text>
+  <text x="38" y="340" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">15</text>
+  <text x="38" y="360" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">16</text>
+  <text x="38" y="380" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">17</text>
+  <text x="38" y="400" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.15)">18</text>
+
+  <!-- Active line highlight -->
+  <rect x="49" y="168" width="711" height="20" fill="rgba(0,150,136,0.08)"/>
+
+  <!-- JS Code -->
+  <text x="64" y="60" font-family="'JetBrains Mono', monospace" font-size="12" fill="#6a9955">// Skill-Test: Express.js JWT Auth Middleware</text>
+  <text x="64" y="80" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">const</tspan><tspan fill="#d4d4d4"> jwt = </tspan><tspan fill="#dcdcaa">require</tspan><tspan fill="#d4d4d4">(</tspan><tspan fill="#ce9178">'jsonwebtoken'</tspan><tspan fill="#d4d4d4">);</tspan>
+  </text>
+  <text x="64" y="100" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">const</tspan><tspan fill="#d4d4d4"> SECRET = process.env.</tspan><tspan fill="#9cdcfe">JWT_SECRET</tspan><tspan fill="#d4d4d4">;</tspan>
+  </text>
+  <!-- blank -->
+  <text x="64" y="140" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">const</tspan>
+    <tspan fill="#dcdcaa"> verifyToken</tspan>
+    <tspan fill="#d4d4d4"> = (req, res, next) => {</tspan>
+  </text>
+  <text x="64" y="160" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">  const</tspan><tspan fill="#d4d4d4"> token = req.headers[</tspan><tspan fill="#ce9178">'authorization'</tspan><tspan fill="#d4d4d4">]</tspan>
+  </text>
+  <!-- Active line -->
+  <text x="64" y="180" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#d4d4d4">    ?.split(</tspan><tspan fill="#ce9178">' '</tspan><tspan fill="#d4d4d4">)[</tspan><tspan fill="#b5cea8">1</tspan><tspan fill="#d4d4d4">];</tspan>
+  </text>
+  <text x="64" y="200" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">  if</tspan><tspan fill="#d4d4d4"> (!token) </tspan><tspan fill="#c586c0">return</tspan><tspan fill="#d4d4d4"> res.</tspan><tspan fill="#dcdcaa">status</tspan><tspan fill="#d4d4d4">(</tspan><tspan fill="#b5cea8">401</tspan><tspan fill="#d4d4d4">).</tspan><tspan fill="#dcdcaa">json</tspan><tspan fill="#d4d4d4">({ error: </tspan><tspan fill="#ce9178">'No token'</tspan><tspan fill="#d4d4d4"> });</tspan>
+  </text>
+  <!-- blank -->
+  <text x="64" y="240" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">  try</tspan><tspan fill="#d4d4d4"> {</tspan>
+  </text>
+  <text x="64" y="260" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#d4d4d4">    req.user = jwt.</tspan><tspan fill="#dcdcaa">verify</tspan><tspan fill="#d4d4d4">(token, SECRET);</tspan>
+  </text>
+  <text x="64" y="280" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#dcdcaa">    next</tspan><tspan fill="#d4d4d4">();</tspan>
+  </text>
+  <text x="64" y="300" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">  } catch</tspan><tspan fill="#d4d4d4"> (err) {</tspan>
+  </text>
+  <text x="64" y="320" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#d4d4d4">    res.</tspan><tspan fill="#dcdcaa">status</tspan><tspan fill="#d4d4d4">(</tspan><tspan fill="#b5cea8">403</tspan><tspan fill="#d4d4d4">).</tspan><tspan fill="#dcdcaa">json</tspan><tspan fill="#d4d4d4">({ error: </tspan><tspan fill="#ce9178">'Invalid token'</tspan><tspan fill="#d4d4d4"> });</tspan>
+  </text>
+  <text x="64" y="340" font-family="'JetBrains Mono', monospace" font-size="12" fill="#d4d4d4">  }</text>
+  <text x="64" y="360" font-family="'JetBrains Mono', monospace" font-size="12" fill="#d4d4d4">};</text>
+  <!-- blank -->
+  <text x="64" y="400" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">module</tspan><tspan fill="#d4d4d4">.exports = { verifyToken };</tspan>
+  </text>
+
+  <!-- Status bar -->
+  <rect x="0" y="404" width="760" height="16" fill="url(#status-bar3)"/>
+  <text x="64" y="415" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(255,255,255,0.85)">JavaScript  ·  UTF-8  ·  Line 7, Col 18  ·  Ln 18</text>
+  <text x="700" y="415" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(255,255,255,0.7)">Skill-Test</text>
+</svg>

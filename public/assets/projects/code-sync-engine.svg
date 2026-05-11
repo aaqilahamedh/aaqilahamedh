@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="100%" style="stop-color:#0a0d14"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Window -->
+  <rect width="760" height="420" rx="10" fill="url(#bg)"/>
+  <!-- Title bar -->
+  <rect width="760" height="36" rx="10" fill="#161b22"/>
+  <rect y="18" width="760" height="18" fill="#161b22"/>
+  <circle cx="16" cy="18" r="5.5" fill="#ff5f57"/>
+  <circle cx="34" cy="18" r="5.5" fill="#ffbd2e"/>
+  <circle cx="52" cy="18" r="5.5" fill="#28c840"/>
+  <text x="380" y="22" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="rgba(255,255,255,0.3)">sync_node.cs — Offline-First Reconciliation Engine</text>
+  <!-- Line numbers gutter -->
+  <rect x="0" y="36" width="48" height="384" fill="#0d1117"/>
+  <rect x="48" y="36" width="1" height="384" fill="rgba(255,255,255,0.06)"/>
+
+  <!-- Line numbers -->
+  <text x="38" y="60" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">1</text>
+  <text x="38" y="80" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">2</text>
+  <text x="38" y="100" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">3</text>
+  <text x="38" y="120" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">4</text>
+  <text x="38" y="140" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">5</text>
+  <text x="38" y="160" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">6</text>
+  <text x="38" y="180" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">7</text>
+  <text x="38" y="200" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">8</text>
+  <text x="38" y="220" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">9</text>
+  <text x="38" y="240" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">10</text>
+  <text x="38" y="260" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">11</text>
+  <text x="38" y="280" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">12</text>
+  <text x="38" y="300" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">13</text>
+  <text x="38" y="320" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">14</text>
+  <text x="38" y="340" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">15</text>
+  <text x="38" y="360" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">16</text>
+  <text x="38" y="380" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">17</text>
+  <text x="38" y="400" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="12" fill="rgba(255,255,255,0.18)">18</text>
+
+  <!-- Active line highlight -->
+  <rect x="49" y="188" width="711" height="20" fill="rgba(97,0,148,0.12)"/>
+
+  <!-- Code content -->
+  <!-- Line 1: comment -->
+  <text x="64" y="60" font-family="'JetBrains Mono', monospace" font-size="12" fill="#6a9955">// Offline-First Sync Engine — Local DB Reconciliation</text>
+  <!-- Line 2: using -->
+  <text x="64" y="80" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">using</tspan>
+    <tspan fill="#9cdcfe"> System.Data.SqlClient;</tspan>
+  </text>
+  <!-- Line 3 -->
+  <text x="64" y="100" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">using</tspan>
+    <tspan fill="#9cdcfe"> System.Threading.Tasks;</tspan>
+  </text>
+  <!-- Line 4: blank -->
+  <!-- Line 5: class -->
+  <text x="64" y="140" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#569cd6">public class</tspan>
+    <tspan fill="#4ec9b0"> SyncNode</tspan>
+  </text>
+  <!-- Line 6: brace -->
+  <text x="64" y="160" font-family="'JetBrains Mono', monospace" font-size="12" fill="#d4d4d4">{</text>
+  <!-- Line 7: field -->
+  <text x="80" y="180" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#569cd6">private</tspan>
+    <tspan fill="#4ec9b0"> SqlConnection</tspan>
+    <tspan fill="#d4d4d4"> _localDb;</tspan>
+  </text>
+  <!-- Line 8: active line — method -->
+  <text x="80" y="200" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#569cd6">private</tspan>
+    <tspan fill="#569cd6"> bool</tspan>
+    <tspan fill="#d4d4d4"> _isOnline = </tspan>
+    <tspan fill="#569cd6">false</tspan>
+    <tspan fill="#d4d4d4">;</tspan>
+  </text>
+  <!-- Line 9: blank -->
+  <!-- Line 10: method -->
+  <text x="80" y="240" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#569cd6">public async</tspan>
+    <tspan fill="#4ec9b0"> Task</tspan>
+    <tspan fill="#dcdcaa"> FlushMutations</tspan>
+    <tspan fill="#d4d4d4">()</tspan>
+  </text>
+  <!-- Line 11 -->
+  <text x="80" y="260" font-family="'JetBrains Mono', monospace" font-size="12" fill="#d4d4d4">  {</text>
+  <!-- Line 12 -->
+  <text x="80" y="280" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">    var</tspan>
+    <tspan fill="#d4d4d4"> pending = </tspan>
+    <tspan fill="#dcdcaa">GetPendingLocal</tspan>
+    <tspan fill="#d4d4d4">();</tspan>
+  </text>
+  <!-- Line 13 -->
+  <text x="80" y="300" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#c586c0">    foreach</tspan>
+    <tspan fill="#d4d4d4"> (</tspan>
+    <tspan fill="#c586c0">var</tspan>
+    <tspan fill="#d4d4d4"> mutation </tspan>
+    <tspan fill="#c586c0">in</tspan>
+    <tspan fill="#d4d4d4"> pending)</tspan>
+  </text>
+  <!-- Line 14 -->
+  <text x="80" y="320" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#d4d4d4">      </tspan>
+    <tspan fill="#c586c0">await</tspan>
+    <tspan fill="#dcdcaa"> SyncToMaster</tspan>
+    <tspan fill="#d4d4d4">(mutation);</tspan>
+  </text>
+  <!-- Line 15 -->
+  <text x="80" y="340" font-family="'JetBrains Mono', monospace" font-size="12" fill="#6a9955">    // Zero-downtime: local writes never block</text>
+  <!-- Line 16 -->
+  <text x="80" y="360" font-family="'JetBrains Mono', monospace" font-size="12">
+    <tspan fill="#dcdcaa">    Log</tspan>
+    <tspan fill="#d4d4d4">(</tspan>
+    <tspan fill="#ce9178">"Sync complete: "</tspan>
+    <tspan fill="#d4d4d4"> + pending.Count + </tspan>
+    <tspan fill="#ce9178">" mutations flushed"</tspan>
+    <tspan fill="#d4d4d4">);</tspan>
+  </text>
+  <!-- Line 17 -->
+  <text x="80" y="380" font-family="'JetBrains Mono', monospace" font-size="12" fill="#d4d4d4">  }</text>
+  <!-- Line 18 -->
+  <text x="64" y="400" font-family="'JetBrains Mono', monospace" font-size="12" fill="#d4d4d4">}</text>
+
+  <!-- Cursor on active line -->
+  <rect x="382" y="190" width="2" height="14" fill="rgba(255,255,255,0.7)"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+
+  <!-- Status bar -->
+  <rect x="0" y="404" width="760" height="16" fill="#007acc"/>
+  <text x="64" y="415" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(255,255,255,0.8)">C#  ·  UTF-8  ·  CRLF  ·  Line 8, Col 28  ·  Ln 18</text>
+  <text x="740" y="415" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(255,255,255,0.7)">● Spaces: 4</text>
+</svg>

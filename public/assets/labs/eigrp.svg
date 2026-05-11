@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <pattern id="grid-eigrp" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(100,180,255,0.08)" stroke-width="0.5"/>
+    </pattern>
+    <filter id="glow-eigrp">
+      <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+      <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <marker id="arrow-e" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L7,3 z" fill="rgba(100,180,255,0.6)"/>
+    </marker>
+  </defs>
+
+  <rect width="800" height="500" fill="#0a0e1a"/>
+  <rect width="800" height="500" fill="url(#grid-eigrp)"/>
+
+  <text x="400" y="38" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" fill="rgba(100,180,255,0.5)" letter-spacing="4">EIGRP HUB-AND-SPOKE — AS 100</text>
+
+  <!-- HQ Hub Router (center) -->
+  <circle cx="400" cy="230" r="40" fill="rgba(100,180,255,0.08)" stroke="#64b4ff" stroke-width="2" filter="url(#glow-eigrp)"/>
+  <text x="400" y="225" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64b4ff">HQ-CORE</text>
+  <text x="400" y="238" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="rgba(100,180,255,0.6)">10.0.0.1/24</text>
+  <text x="400" y="250" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(100,180,255,0.4)">EIGRP AS100</text>
+
+  <!-- Branch A — Top Left -->
+  <circle cx="160" cy="130" r="30" fill="rgba(74,240,160,0.07)" stroke="#4af0a0" stroke-width="1.5" filter="url(#glow-eigrp)"/>
+  <text x="160" y="126" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#4af0a0">BR-A</text>
+  <text x="160" y="139" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(74,240,160,0.5)">10.1.0.1/24</text>
+  <line x1="186" y1="150" x2="364" y2="205" stroke="#4af0a0" stroke-width="1.5" marker-end="url(#arrow-e)"/>
+  <text x="270" y="168" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(74,240,160,0.7)" transform="rotate(-16,270,168)">BW:10M D:1000  FD:28160</text>
+  <text x="270" y="179" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" fill="rgba(74,240,160,0.45)" transform="rotate(-16,270,179)">▶ SUCCESSOR</text>
+
+  <!-- Branch B — Top Right -->
+  <circle cx="640" cy="130" r="30" fill="rgba(255,204,68,0.07)" stroke="#ffcc44" stroke-width="1.5" filter="url(#glow-eigrp)"/>
+  <text x="640" y="126" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#ffcc44">BR-B</text>
+  <text x="640" y="139" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(255,204,68,0.5)">10.2.0.1/24</text>
+  <line x1="614" y1="150" x2="436" y2="205" stroke="#ffcc44" stroke-width="1.5" marker-end="url(#arrow-e)"/>
+  <text x="530" y="168" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(255,204,68,0.7)" transform="rotate(16,530,168)">BW:5M D:2000  FD:33280</text>
+  <text x="530" y="179" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" fill="rgba(255,204,68,0.45)" transform="rotate(16,530,179)">▶ SUCCESSOR</text>
+
+  <!-- Branch C — Left -->
+  <circle cx="110" cy="280" r="30" fill="rgba(255,126,179,0.07)" stroke="#ff7eb3" stroke-width="1.5" filter="url(#glow-eigrp)"/>
+  <text x="110" y="276" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#ff7eb3">BR-C</text>
+  <text x="110" y="289" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(255,126,179,0.5)">10.3.0.1/24</text>
+  <line x1="138" y1="272" x2="361" y2="228" stroke="#ff7eb3" stroke-width="1.5" marker-end="url(#arrow-e)"/>
+  <text x="235" y="256" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(255,126,179,0.7)" transform="rotate(-10,235,256)">BW:2M D:5000  FD:51200</text>
+  <text x="235" y="267" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" fill="rgba(255,126,179,0.45)" transform="rotate(-10,235,267)">▶ FEASIBLE SUCCESSOR</text>
+
+  <!-- Branch D — Right -->
+  <circle cx="690" cy="280" r="30" fill="rgba(180,100,255,0.07)" stroke="#b464ff" stroke-width="1.5" filter="url(#glow-eigrp)"/>
+  <text x="690" y="276" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#b464ff">BR-D</text>
+  <text x="690" y="289" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(180,100,255,0.5)">10.4.0.1/24</text>
+  <line x1="662" y1="272" x2="439" y2="228" stroke="#b464ff" stroke-width="1.5" marker-end="url(#arrow-e)"/>
+  <text x="565" y="256" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(180,100,255,0.7)" transform="rotate(10,565,256)">BW:8M D:1500  FD:30720</text>
+  <text x="565" y="267" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" fill="rgba(180,100,255,0.45)" transform="rotate(10,565,267)">▶ SUCCESSOR</text>
+
+  <!-- DUAL Algorithm box -->
+  <rect x="320" y="290" width="160" height="60" rx="4" fill="rgba(100,180,255,0.05)" stroke="rgba(100,180,255,0.3)" stroke-width="1"/>
+  <text x="400" y="308" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="rgba(100,180,255,0.6)" letter-spacing="1">DUAL ALGORITHM</text>
+  <text x="400" y="323" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(100,180,255,0.45)">FD = BW + Delay metric</text>
+  <text x="400" y="338" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(100,180,255,0.45)">AD &lt; FD → Feasible Route</text>
+
+  <!-- Metric box -->
+  <rect x="20" y="370" width="240" height="110" rx="4" fill="rgba(10,14,26,0.9)" stroke="rgba(100,180,255,0.2)" stroke-width="1"/>
+  <text x="35" y="388" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(100,180,255,0.5)" letter-spacing="2">EIGRP METRIC FORMULA</text>
+  <text x="35" y="406" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="rgba(200,220,255,0.7)">Metric = [K1×BW + K3×Delay]×256</text>
+  <text x="35" y="421" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(200,220,255,0.5)">K1=1 K2=0 K3=1 K4=0 K5=0</text>
+  <text x="35" y="436" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(200,220,255,0.5)">BW = 10^7 / min(interface BW)</text>
+  <text x="35" y="451" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(200,220,255,0.5)">Delay = sum(delay) / 10</text>
+  <text x="35" y="466" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(200,220,255,0.5)">Hello: 5s  |  Hold: 15s  |  AS: 100</text>
+
+  <!-- Neighbor table -->
+  <rect x="290" y="370" width="490" height="110" rx="4" fill="rgba(10,14,26,0.9)" stroke="rgba(100,180,255,0.2)" stroke-width="1"/>
+  <text x="305" y="388" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(100,180,255,0.5)" letter-spacing="2">NEIGHBOR TABLE (HQ-CORE)</text>
+  <text x="305" y="406" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#4af0a0">10.1.0.1   Gi0/0  Up 1d  Q:0  SRTT:4ms  RTO:200</text>
+  <text x="305" y="421" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#ffcc44">10.2.0.1   Gi0/1  Up 1d  Q:0  SRTT:8ms  RTO:200</text>
+  <text x="305" y="436" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#ff7eb3">10.3.0.1   Gi0/2  Up 2d  Q:0  SRTT:12ms RTO:200</text>
+  <text x="305" y="451" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="#b464ff">10.4.0.1   Gi0/3  Up 1d  Q:0  SRTT:6ms  RTO:200</text>
+  <text x="305" y="466" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(100,180,255,0.35)">Packets: Hello  Update  Query  Reply  ACK — RTP guaranteed delivery</text>
+
+  <text x="780" y="492" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="7" fill="rgba(100,180,255,0.2)" letter-spacing="1">LAB-SIM / EIGRP</text>
+</svg>

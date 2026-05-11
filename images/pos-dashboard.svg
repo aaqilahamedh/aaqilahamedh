@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f1118;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#090c12;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="sidebar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0b0e18;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0d1120;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="card-a" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a2a1e;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0f1a12;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="card-b" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e1a12;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#1a1408;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="card-c" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#12181e;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#0c121a;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="bar-green" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#2d8a4e;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#34a85a;stop-opacity:1"/>
+    </linearGradient>
+    <linearGradient id="bar-amber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8a6b1e;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#c49a2a;stop-opacity:1"/>
+    </linearGradient>
+    <filter id="card-shadow">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="rgba(0,0,0,0.5)"/>
+    </filter>
+  </defs>
+
+  <!-- Window chrome -->
+  <rect width="960" height="560" rx="10" fill="url(#bg-grad)"/>
+
+  <!-- Title bar -->
+  <rect width="960" height="38" rx="10" fill="#070a10"/>
+  <rect y="20" width="960" height="18" fill="#070a10"/>
+  <circle cx="18" cy="19" r="6" fill="#ff5f57" opacity="0.9"/>
+  <circle cx="38" cy="19" r="6" fill="#ffbd2e" opacity="0.9"/>
+  <circle cx="58" cy="19" r="6" fill="#28c840" opacity="0.9"/>
+  <text x="480" y="23" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="rgba(255,255,255,0.35)">POS Management Suite — Multi-Business Terminal v2.4</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="38" width="200" height="522" fill="url(#sidebar-grad)"/>
+  <rect x="200" y="38" width="1" height="522" fill="rgba(255,255,255,0.05)"/>
+
+  <!-- Sidebar logo -->
+  <rect x="16" y="54" width="28" height="28" rx="6" fill="rgba(52,168,90,0.2)" stroke="#34a85a" stroke-width="1.5"/>
+  <text x="30" y="73" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#34a85a" font-weight="700">P</text>
+  <text x="56" y="65" font-family="'Inter', sans-serif" font-size="11" fill="rgba(255,255,255,0.85)" font-weight="600">POS Suite</text>
+  <text x="56" y="78" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(255,255,255,0.3)">Multi-Business</text>
+
+  <!-- Sidebar nav items -->
+  <rect x="12" y="100" width="176" height="32" rx="6" fill="rgba(52,168,90,0.15)" stroke="rgba(52,168,90,0.3)" stroke-width="1"/>
+  <rect x="22" y="110" width="10" height="10" rx="2" fill="#34a85a" opacity="0.8"/>
+  <text x="40" y="120" font-family="'Inter', sans-serif" font-size="11" fill="#34a85a" font-weight="600">Dashboard</text>
+
+  <rect x="22" y="144" width="10" height="10" rx="2" fill="rgba(255,255,255,0.2)" opacity="0.6"/>
+  <text x="40" y="154" font-family="'Inter', sans-serif" font-size="11" fill="rgba(255,255,255,0.45)">Inventory</text>
+
+  <rect x="22" y="170" width="10" height="10" rx="2" fill="rgba(255,255,255,0.2)" opacity="0.6"/>
+  <text x="40" y="180" font-family="'Inter', sans-serif" font-size="11" fill="rgba(255,255,255,0.45)">Transactions</text>
+
+  <rect x="22" y="196" width="10" height="10" rx="2" fill="rgba(255,255,255,0.2)" opacity="0.6"/>
+  <text x="40" y="206" font-family="'Inter', sans-serif" font-size="11" fill="rgba(255,255,255,0.45)">Reports</text>
+
+  <!-- Divider -->
+  <line x1="20" y1="225" x2="180" y2="225" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+
+  <!-- Business modules -->
+  <text x="20" y="245" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(255,255,255,0.25)" letter-spacing="1.5">MODULES</text>
+
+  <rect x="12" y="252" width="176" height="26" rx="5" fill="rgba(196,154,42,0.1)" stroke="rgba(196,154,42,0.2)" stroke-width="1"/>
+  <circle cx="26" cy="265" r="5" fill="#c49a2a" opacity="0.7"/>
+  <text x="38" y="269" font-family="'Inter', sans-serif" font-size="10" fill="rgba(196,154,42,0.85)">Construction Logistics</text>
+
+  <rect x="12" y="284" width="176" height="26" rx="5" fill="rgba(100,164,255,0.08)" stroke="rgba(100,164,255,0.15)" stroke-width="1"/>
+  <circle cx="26" cy="297" r="5" fill="#64a4ff" opacity="0.6"/>
+  <text x="38" y="301" font-family="'Inter', sans-serif" font-size="10" fill="rgba(100,164,255,0.75)">Catering Logistics</text>
+
+  <!-- Status indicator at bottom -->
+  <rect x="12" y="490" width="176" height="40" rx="6" fill="rgba(52,168,90,0.07)" stroke="rgba(52,168,90,0.15)" stroke-width="1"/>
+  <circle cx="26" cy="507" r="4" fill="#34a85a"/>
+  <circle cx="26" cy="507" r="4" fill="#34a85a" opacity="0.3"><animate attributeName="r" values="4;8;4" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.3;0;0.3" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="38" y="505" font-family="'JetBrains Mono', monospace" font-size="8" fill="#34a85a">OFFLINE READY</text>
+  <text x="38" y="518" font-family="'JetBrains Mono', monospace" font-size="7.5" fill="rgba(52,168,90,0.5)">Local DB synced: 2m ago</text>
+
+  <!-- Main content area -->
+  <!-- Topbar -->
+  <rect x="200" y="38" width="760" height="48" fill="rgba(255,255,255,0.02)"/>
+  <text x="224" y="58" font-family="'Inter', sans-serif" font-size="13" fill="rgba(255,255,255,0.8)" font-weight="600">Dashboard</text>
+  <text x="224" y="72" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(255,255,255,0.3)">Thu, 08 May 2026 — All Modules Active</text>
+  <rect x="824" y="50" width="80" height="24" rx="12" fill="rgba(52,168,90,0.15)" stroke="rgba(52,168,90,0.4)" stroke-width="1"/>
+  <text x="864" y="66" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" fill="#34a85a">+ New Sale</text>
+  <line x1="200" y1="86" x2="960" y2="86" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+  <!-- Stat Cards Row -->
+  <!-- Card 1: Revenue -->
+  <rect x="216" y="100" width="160" height="85" rx="8" fill="url(#card-a)" filter="url(#card-shadow)"/>
+  <rect x="216" y="100" width="160" height="85" rx="8" fill="none" stroke="rgba(52,168,90,0.25)" stroke-width="1"/>
+  <text x="232" y="120" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(52,168,90,0.6)" letter-spacing="1">TODAY'S REVENUE</text>
+  <text x="232" y="148" font-family="'Inter', sans-serif" font-size="22" fill="#ffffff" font-weight="700">Rs. 84,200</text>
+  <text x="232" y="165" font-family="'Inter', sans-serif" font-size="9" fill="rgba(52,168,90,0.7)">▲ 12.4% vs yesterday</text>
+
+  <!-- Card 2: Transactions -->
+  <rect x="392" y="100" width="160" height="85" rx="8" fill="url(#card-b)" filter="url(#card-shadow)"/>
+  <rect x="392" y="100" width="160" height="85" rx="8" fill="none" stroke="rgba(196,154,42,0.25)" stroke-width="1"/>
+  <text x="408" y="120" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(196,154,42,0.6)" letter-spacing="1">TRANSACTIONS</text>
+  <text x="408" y="148" font-family="'Inter', sans-serif" font-size="22" fill="#ffffff" font-weight="700">247</text>
+  <text x="408" y="165" font-family="'Inter', sans-serif" font-size="9" fill="rgba(196,154,42,0.7)">38 pending sync</text>
+
+  <!-- Card 3: Inventory -->
+  <rect x="568" y="100" width="160" height="85" rx="8" fill="url(#card-c)" filter="url(#card-shadow)"/>
+  <rect x="568" y="100" width="160" height="85" rx="8" fill="none" stroke="rgba(100,164,255,0.25)" stroke-width="1"/>
+  <text x="584" y="120" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(100,164,255,0.6)" letter-spacing="1">INVENTORY ITEMS</text>
+  <text x="584" y="148" font-family="'Inter', sans-serif" font-size="22" fill="#ffffff" font-weight="700">1,482</text>
+  <text x="584" y="165" font-family="'Inter', sans-serif" font-size="9" fill="rgba(100,164,255,0.7)">14 low-stock alerts</text>
+
+  <!-- Card 4: Uptime -->
+  <rect x="744" y="100" width="192" height="85" rx="8" fill="rgba(14,18,28,0.9)" filter="url(#card-shadow)"/>
+  <rect x="744" y="100" width="192" height="85" rx="8" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <text x="760" y="120" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(255,255,255,0.3)" letter-spacing="1">UPTIME RECORD</text>
+  <text x="760" y="148" font-family="'Inter', sans-serif" font-size="22" fill="#34a85a" font-weight="700">100%</text>
+  <text x="760" y="165" font-family="'Inter', sans-serif" font-size="9" fill="rgba(255,255,255,0.3)">48hr+ outage survived</text>
+
+  <!-- Chart Area -->
+  <rect x="216" y="200" width="480" height="200" rx="8" fill="rgba(14,18,26,0.7)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <text x="236" y="224" font-family="'Inter', sans-serif" font-size="11" fill="rgba(255,255,255,0.7)" font-weight="600">Sales Activity — Construction vs Catering</text>
+  <!-- Chart grid lines -->
+  <line x1="236" y1="240" x2="680" y2="240" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <line x1="236" y1="260" x2="680" y2="260" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <line x1="236" y1="280" x2="680" y2="280" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <line x1="236" y1="300" x2="680" y2="300" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <line x1="236" y1="320" x2="680" y2="320" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <line x1="236" y1="340" x2="680" y2="340" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <line x1="236" y1="360" x2="680" y2="360" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <line x1="236" y1="380" x2="680" y2="380" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <!-- Construction bars (amber) -->
+  <rect x="256" y="310" width="28" height="68" rx="3" fill="url(#bar-amber)" opacity="0.85"/>
+  <rect x="316" y="290" width="28" height="88" rx="3" fill="url(#bar-amber)" opacity="0.85"/>
+  <rect x="376" y="270" width="28" height="108" rx="3" fill="url(#bar-amber)" opacity="0.85"/>
+  <rect x="436" y="300" width="28" height="78" rx="3" fill="url(#bar-amber)" opacity="0.85"/>
+  <rect x="496" y="260" width="28" height="118" rx="3" fill="url(#bar-amber)" opacity="0.85"/>
+  <rect x="556" y="280" width="28" height="98" rx="3" fill="url(#bar-amber)" opacity="0.85"/>
+  <rect x="616" y="250" width="28" height="128" rx="3" fill="url(#bar-amber)" opacity="0.85"/>
+  <!-- Catering bars (green) -->
+  <rect x="288" y="340" width="28" height="38" rx="3" fill="url(#bar-green)" opacity="0.75"/>
+  <rect x="348" y="320" width="28" height="58" rx="3" fill="url(#bar-green)" opacity="0.75"/>
+  <rect x="408" y="330" width="28" height="48" rx="3" fill="url(#bar-green)" opacity="0.75"/>
+  <rect x="468" y="310" width="28" height="68" rx="3" fill="url(#bar-green)" opacity="0.75"/>
+  <rect x="528" y="300" width="28" height="78" rx="3" fill="url(#bar-green)" opacity="0.75"/>
+  <rect x="588" y="320" width="28" height="58" rx="3" fill="url(#bar-green)" opacity="0.75"/>
+  <rect x="648" y="295" width="28" height="83" rx="3" fill="url(#bar-green)" opacity="0.75"/>
+  <!-- X labels -->
+  <text x="270" y="395" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(255,255,255,0.25)">Mon</text>
+  <text x="330" y="395" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(255,255,255,0.25)">Tue</text>
+  <text x="390" y="395" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(255,255,255,0.25)">Wed</text>
+  <text x="450" y="395" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(255,255,255,0.25)">Thu</text>
+  <text x="510" y="395" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(255,255,255,0.25)">Fri</text>
+  <text x="570" y="395" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(255,255,255,0.25)">Sat</text>
+  <text x="630" y="395" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(255,255,255,0.25)">Sun</text>
+  <!-- Legend -->
+  <rect x="480" y="213" width="10" height="8" rx="2" fill="url(#bar-amber)"/>
+  <text x="496" y="221" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(196,154,42,0.7)">Construction</text>
+  <rect x="570" y="213" width="10" height="8" rx="2" fill="url(#bar-green)"/>
+  <text x="586" y="221" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(52,168,90,0.7)">Catering</text>
+
+  <!-- Inventory Module Panel (right) -->
+  <rect x="712" y="200" width="224" height="200" rx="8" fill="rgba(14,18,26,0.7)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <text x="728" y="224" font-family="'Inter', sans-serif" font-size="11" fill="rgba(255,255,255,0.7)" font-weight="600">Inventory Modules</text>
+  <!-- Module list items -->
+  <rect x="724" y="234" width="196" height="30" rx="5" fill="rgba(196,154,42,0.08)" stroke="rgba(196,154,42,0.15)" stroke-width="1"/>
+  <text x="740" y="250" font-family="'Inter', sans-serif" font-size="10" fill="rgba(196,154,42,0.85)">Construction Materials</text>
+  <text x="890" y="250" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(196,154,42,0.6)">612 SKU</text>
+  <rect x="724" y="270" width="196" height="30" rx="5" fill="rgba(100,164,255,0.07)" stroke="rgba(100,164,255,0.13)" stroke-width="1"/>
+  <text x="740" y="286" font-family="'Inter', sans-serif" font-size="10" fill="rgba(100,164,255,0.8)">Catering Supplies</text>
+  <text x="890" y="286" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(100,164,255,0.55)">438 SKU</text>
+  <rect x="724" y="306" width="196" height="30" rx="5" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="740" y="322" font-family="'Inter', sans-serif" font-size="10" fill="rgba(255,255,255,0.45)">Shared Equipment</text>
+  <text x="890" y="322" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(255,255,255,0.3)">245 SKU</text>
+  <rect x="724" y="342" width="196" height="30" rx="5" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.07)" stroke-width="1"/>
+  <text x="740" y="358" font-family="'Inter', sans-serif" font-size="10" fill="rgba(255,255,255,0.45)">Office Consumables</text>
+  <text x="890" y="358" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(255,255,255,0.3)">187 SKU</text>
+  <text x="728" y="388" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(255,255,255,0.2)">TOTAL: 1,482 items — 4 independent modules</text>
+
+  <!-- Sync Log panel -->
+  <rect x="216" y="416" width="480" height="104" rx="8" fill="rgba(14,18,26,0.7)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <text x="236" y="436" font-family="'Inter', sans-serif" font-size="11" fill="rgba(255,255,255,0.7)" font-weight="600">Offline Sync Log</text>
+  <text x="660" y="436" text-anchor="end" font-family="'JetBrains Mono', monospace" font-size="8" fill="rgba(52,168,90,0.6)">● LIVE</text>
+  <text x="236" y="456" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(52,168,90,0.7)">[09:14:02]  SYNC OK   — 38 mutations flushed to master DB</text>
+  <text x="236" y="472" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(255,255,255,0.3)">[09:13:58]  OFFLINE   — Local SQL write (Construction Tx #247)</text>
+  <text x="236" y="488" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(255,255,255,0.3)">[09:13:45]  OFFLINE   — Local SQL write (Catering Tx #246)</text>
+  <text x="236" y="504" font-family="'JetBrains Mono', monospace" font-size="9" fill="rgba(196,154,42,0.5)">[09:00:00]  WARN      — Network link dropped, failover active</text>
+
+  <!-- Recent Transactions -->
+  <rect x="712" y="416" width="224" height="104" rx="8" fill="rgba(14,18,26,0.7)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+  <text x="728" y="436" font-family="'Inter', sans-serif" font-size="11" fill="rgba(255,255,255,0.7)" font-weight="600">Recent Transactions</text>
+  <line x1="724" y1="442" x2="928" y2="442" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+  <text x="728" y="458" font-family="'Inter', sans-serif" font-size="9.5" fill="rgba(255,255,255,0.55)">Cement 50kg × 20</text>
+  <text x="920" y="458" text-anchor="end" font-family="'Inter', sans-serif" font-size="9.5" fill="rgba(196,154,42,0.75)">Rs. 6,000</text>
+  <text x="728" y="474" font-family="'Inter', sans-serif" font-size="9.5" fill="rgba(255,255,255,0.55)">Catering Set × 8</text>
+  <text x="920" y="474" text-anchor="end" font-family="'Inter', sans-serif" font-size="9.5" fill="rgba(100,164,255,0.7)">Rs. 3,200</text>
+  <text x="728" y="490" font-family="'Inter', sans-serif" font-size="9.5" fill="rgba(255,255,255,0.55)">Steel Rebar × 100</text>
+  <text x="920" y="490" text-anchor="end" font-family="'Inter', sans-serif" font-size="9.5" fill="rgba(196,154,42,0.75)">Rs. 14,500</text>
+  <text x="728" y="506" font-family="'Inter', sans-serif" font-size="9.5" fill="rgba(255,255,255,0.55)">Buffet Service × 1</text>
+  <text x="920" y="506" text-anchor="end" font-family="'Inter', sans-serif" font-size="9.5" fill="rgba(100,164,255,0.7)">Rs. 22,000</text>
+</svg>
